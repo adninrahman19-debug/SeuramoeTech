@@ -1,0 +1,8 @@
+{
+  "name": "SeuramoeTech SaaS",
+  "description": "Integrated tech ecosystem for laptop sales, accessories, and service management in the Aceh and Sumatra region.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
